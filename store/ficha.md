@@ -33,6 +33,7 @@ PaperTrading no está afiliada a Binance ni a Hyperliquid.
 - Capturas: mínimo 2 del teléfono (tómalas con la app instalada)
 - Público objetivo: 18 años o más
 - Acceso a la app: todo disponible sin iniciar sesión
+- Política de privacidad: https://demurest33.github.io/paper-trading-app/privacidad.html
 - Anuncios: no
 
 ## Seguridad de los datos (propuesta, revísala antes de enviar)
